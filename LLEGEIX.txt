@@ -1,0 +1,5 @@
+Obre index.html amb el navegador o Visual Studio Code.
+Les imatges i el vídeo són recursos originals de demostració.
+El formulari valida els camps però no envia dades (els camps no tenen atribut name).
+Pendent: prototips, validació oficial HTML/CSS/Schema, Trello, GitHub Pages i vídeo explicatiu amb veu pròpia.
+Revisa i personalitza els textos abans de lliurar.

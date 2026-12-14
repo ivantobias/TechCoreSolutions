@@ -1,0 +1,90 @@
+/* Estils generals */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #333333;
+    line-height: 1.5;
+}
+header, footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+.nom {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+nav {
+    background-color: #c4a484;
+    text-align: center;
+    padding: 12px;
+}
+nav a {
+    color: #222222;
+    margin: 8px;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+main {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+h1, h2 {
+    color: #594534;
+}
+a { color: #65472e; }
+footer a { color: white; }
+img, video {
+    max-width: 100%;
+    width: 520px;
+    height: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: left;
+}
+th { background-color: #e5d6c5; }
+form label { display: block; }
+input, select, textarea {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+}
+#nom, #correu, #servei, #missatge {
+    display: block;
+    width: 100%;
+}
+button {
+    background-color: #594534;
+    color: white;
+    padding: 10px 18px;
+    border: 0;
+    cursor: pointer;
+}
+/* Adaptació a pantalles petites */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        padding: 5px;
+    }
+    section { padding: 12px; }
+    .nom { font-size: 23px; }
+}

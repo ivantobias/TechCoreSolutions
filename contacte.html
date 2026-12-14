@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulari de demostració de contacte.">
+    <title>Contacte - TechCore Solutions</title>
+    <link rel="stylesheet" href="estil.css">
+    <!-- Informació de l'empresa per als cercadors -->
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "TechCore Solutions",
+    "description": "Projecte fictici de serveis informàtics per a una pràctica educativa."
+}
+    </script>
+</head>
+<body>
+    <!-- Capçalera i menú principal -->
+    <header>
+        <p class="nom">TechCore Solutions</p>
+        <p>Serveis informàtics i suport tècnic</p>
+    </header>
+    <nav>
+        <a href="index.html">Inici</a>
+        <a href="serveis.html">Serveis</a>
+        <a href="nosaltres.html">Sobre nosaltres</a>
+        <a href="contacte.html" aria-current="page">Contacte</a>
+    </nav>
+    <!-- Contingut principal -->
+    <main>
+        <section>
+            <h1>Contacte</h1>
+            <p>Formulari de demostració. No introdueixis dades personals reals. No s'envien ni es guarden les dades.</p>
+            <!-- Formulari sense servidor de recepció -->
+            <form>
+                <label for="nom">Nom:</label>
+                <input type="text" id="nom" required>
+                <label for="correu">Correu electrònic:</label>
+                <input type="email" id="correu" required>
+                <label for="servei">Servei:</label>
+                <select id="servei">
+                    <option>Reparació</option>
+                    <option>Manteniment</option>
+                    <option>Xarxes</option>
+                    <option>Altres</option>
+                </select>
+                <label for="missatge">Missatge:</label>
+                <textarea id="missatge" rows="5" required></textarea>
+                <p><label><input type="checkbox" required> He llegit i accepto la <a href="privadesa.html">política de privadesa</a>.</label></p>
+                <button type="submit">Comprovar formulari</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>TechCore Solutions · Projecte educatiu 2026</p>
+        <a href="privadesa.html">Política de privadesa</a>
+    </footer>
+</body>
+</html>
